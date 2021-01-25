@@ -1,15 +1,15 @@
-Welcome to the dotfiles wiki!
+# Dotfiles Wiki Contents
 
-# Config details
+## Config details
 
 `$TERM` is set to `screen-256color` throughout dotfiles to avoid prompt being broken in tmux.
 
-## [inputrc](https://github.com/g6ai/dotfiles/wiki/inputrc)
+* [inputrc](https://github.com/g6ai/dotfiles/wiki/inputrc)
 
-## [vimrc](https://github.com/g6ai/dotfiles/wiki/vimrc)
+* [vimrc](https://github.com/g6ai/dotfiles/wiki/vimrc)
 
-# Deployment
+## Deployment
 
-## [Deploy on macOS](https://github.com/g6ai/dotfiles/wiki/Deploy-on-macOS)
+* [Deploy on macOS](https://github.com/g6ai/dotfiles/wiki/Deploy-on-macOS)
 
-## [Deploy on Windows](https://github.com/g6ai/dotfiles/wiki/Deploy-on-Windows)
+* [Deploy on Windows](https://github.com/g6ai/dotfiles/wiki/Deploy-on-Windows)
