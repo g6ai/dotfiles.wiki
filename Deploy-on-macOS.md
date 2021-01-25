@@ -49,3 +49,5 @@ I use a Python 3.8.6 version installed by pyenv. Its dynamic library (called fra
     ```sh
     $ PYTHON_CONFIGURE_OPTS="--enable-framework" pyenv install 3.8.6
     ```
+
+I tried this with pyenv-virtualenv but no luck.
