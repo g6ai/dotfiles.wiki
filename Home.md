@@ -6,6 +6,8 @@ Welcome to the dotfiles wiki!
 
 ## [inputrc](https://github.com/g6ai/dotfiles/wiki/inputrc)
 
+## [vimrc](https://github.com/g6ai/dotfiles/wiki/vimrc)
+
 # Deployment
 
 ## [Deploy on Windows](https://github.com/g6ai/dotfiles/wiki/Deploy-on-Windows)
