@@ -1,3 +1,3 @@
 Welcome to the dotfiles wiki!
 
-[inputrc]
+[inputrc](https://github.com/g6ai/dotfiles/wiki/inputrc)
