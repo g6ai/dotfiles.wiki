@@ -11,7 +11,7 @@
 * `<leader>L`: move to next buffer
 * `<leader>H`: move to previous buffer
 * `<C-j>`, `<C-k>`, `<C-h>`, `<C-l>`: move among windows
-* `NE`: switch on line numbered from 0. E: ein
+* `NE`: switch on line numbered from 0. E: ein. Works better without relative numbering
 * `NA`: switch off line numbered from 0. A: aus
 
 ## With plugins, none default shortcuts
