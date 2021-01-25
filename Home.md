@@ -1,5 +1,11 @@
 Welcome to the dotfiles wiki!
 
-[inputrc](https://github.com/g6ai/dotfiles/wiki/inputrc)
+# Config details
 
-[Deploy on Windows](https://github.com/g6ai/dotfiles/wiki/Deploy-on-Windows)
+`$TERM` is set to `screen-256color` throughout dotfiles to avoid prompt being broken in tmux.
+
+## [inputrc](https://github.com/g6ai/dotfiles/wiki/inputrc)
+
+# Deployment
+
+## [Deploy on Windows](https://github.com/g6ai/dotfiles/wiki/Deploy-on-Windows)
