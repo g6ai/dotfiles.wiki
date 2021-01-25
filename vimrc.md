@@ -2,7 +2,7 @@
 
 ## Generic
 
-* `;`: leader
+* `;`: leader and localleader
 * `<C-n>`: toggle relative numbering
 * `<leader>y`: copy to system clipboard
 * `<leader>p`: paste from system clipboard
