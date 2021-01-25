@@ -36,5 +36,16 @@ When installing using brew, use the cask version, because it has `python/dyn` an
 
 I use a Python 3.8.6 version installed by pyenv. Its dynamic library (called framework in macOS) is linked in `vimrc`. To build CPython with framework support on macOS:
 
-1. Uninstall `binutils` with brew temporarily. Usually instead of uninstalling we can do `AR=/usr/bin/ar pyenv install ...`, but with option in next step this won't work.
-1. Run `PYTHON_CONFIGURE_OPTS="--enable-framework" pyenv install 3.8.6` in Bash.
+1. Uninstall `binutils` with brew temporarily. Usually instead of uninstalling we can do
+
+    ```sh
+    $ AR=/usr/bin/ar pyenv install ...
+    ```
+
+    but with option in next step this won't work. So we need to uninstall `binutils` and install it back afterwards.
+
+1. Run following in Bash:
+
+    ```sh
+    $ PYTHON_CONFIGURE_OPTS="--enable-framework" pyenv install 3.8.6
+    ```
