@@ -10,4 +10,6 @@ Welcome to the dotfiles wiki!
 
 # Deployment
 
+## [Deploy on macOS](https://github.com/g6ai/dotfiles/wiki/Deploy-on-macOS)
+
 ## [Deploy on Windows](https://github.com/g6ai/dotfiles/wiki/Deploy-on-Windows)
