@@ -14,7 +14,7 @@
 * `NE`: switch on line numbered from 0. E: ein. Works better without relative numbering
 * `NA`: switch off line numbered from 0. A: aus
 
-## With plugins, none default shortcuts
+## Plugin none-default shortcuts
 
 * `<leader>i`: IndentGuidesToggle, `vim-indent-guides` plugin
 * `nt`: toggle NERDTree and refresh Airline, `NERDTree` plugin
