@@ -1,4 +1,26 @@
-This page explains some settings in [`vimrc`](https://github.com/g6ai/dotfiles/blob/master/vim/vimrc).
+# List of shortcuts defined in [`vimrc`](https://github.com/g6ai/dotfiles/blob/master/vim/vimrc)
+
+## Generic
+
+* `;`: leader
+* `<C-n>`: toggle relative numbering
+* `<leader>y`: copy to system clipboard
+* `<leader>p`: paste from system clipboard
+* `<C-p>`: toggle paste mode
+* `<leader>D`: close current buffer and move to the previous one
+* `<leader>L`: move to next buffer
+* `<leader>H`: move to previous buffer
+* `<C-j>`, `<C-k>`, `<C-h>`, `<C-l>`: move among windows
+* `NE`: switch on line numbered from 0. E: ein
+* `NA`: switch off line numbered from 0. A: aus
+
+## With plugins, none default shortcuts
+
+* `<leader>i`: IndentGuidesToggle, `vim-indent-guides` plugin
+* `nt`: toggle NERDTree and refresh Airline, `NERDTree` plugin
+* `ts`: TmuxlineSnapshot to `~/.tmuxline.snapshot`, `tmuxline.vim` plugin
+* `<C-m>`: vim_markdown_preview_hotkey, `vim-markdown-preview` plugin
+* `<leader>ff`: search files, `LeaderF` plugin
 
 # Cursor setting
 
