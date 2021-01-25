@@ -30,6 +30,8 @@ fi
 
 # vi string
 
+To use blinking bar in insert mode, and blinking block in command mode:
+
 ## Bash
 
 See [`inputrc`](https://github.com/g6ai/dotfiles/blob/master/bash/inputrc):
