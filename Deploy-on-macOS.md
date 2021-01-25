@@ -33,3 +33,8 @@ $ sudo chsh -s /usr/local/bin/bash
 # Vim
 
 When installing using brew, use the cask version, because it has `python/dyn` and `python3/dyn` enabled. Otherwise you need to compile Vim.
+
+I use a Python 3.8.6 version installed by pyenv. Its dynamic library (called framework in macOS) is linked in `vimrc`. To build CPython with framework support on macOS:
+
+1. Uninstall `binutils` with brew temporarily. Usually instead of uninstalling we can do `AR=/usr/bin/ar pyenv install ...`, but with option in next step this won't work.
+1. Run `PYTHON_CONFIGURE_OPTS="--enable-framework" pyenv install 3.8.6` in Bash.
