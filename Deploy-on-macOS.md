@@ -10,25 +10,70 @@ GNU bash, version 3.2.57(1)-release (x86_64-apple-darwin18)
 Copyright (C) 2007 Free Software Foundation, Inc.
 ```
 
-To use newer version, install from brew:
+To use newer version,
 
-```sh
-$ brew install bash
-```
+1. Install from brew:
 
-Whitelist it:
+    ```sh
+    $ brew install bash
+    ```
 
-```sh
-$ sudo vim /etc/shells
-```
+1. Whitelist it:
 
-And add `/usr/local/bin/bash` to `/etc/shells`. Finally set default shell:
+    ```sh
+    $ sudo vim /etc/shells
+    ```
 
-```shell
-$ chsh -s /usr/local/bin/bash
-$ echo $BASH_VERSION
-$ sudo chsh -s /usr/local/bin/bash
-```
+    And add `/usr/local/bin/bash` to `/etc/shells`.
+
+1. Finally set default shell:
+
+    ```sh
+    $ chsh -s /usr/local/bin/bash
+    $ echo $BASH_VERSION
+    $ sudo chsh -s /usr/local/bin/bash
+    ```
+
+# tmux-256color
+
+1. Install ncurses:
+
+    ```sh
+    $ brew install ncurses
+    ```
+1. Get terminfo database:
+
+    ```sh
+    $ /usr/local/opt/ncurses/bin/infocmp tmux-256color > ~/tmux-256color.info
+    ```
+
+1. Compile `tmux-256color` terminfo:
+
+    ```sh
+    $ tic -xe tmux-256color tmux-256color.info
+    ```
+
+    This creates a compiled entry in `~/.terminfo`.
+
+    To use `tmux-256color` for all users:
+
+    ```sh
+    $ sudo tic -xe tmux-256color tmux-256color.info
+    ```
+
+    The result is placed into `/usr/share/terminfo`.
+
+1. Check to make sure you can use the compiled description:
+
+    ```sh
+    $ infocmp -x tmux-256color
+    ```
+
+Ref:
+
+* https://github.com/tmux/tmux/issues/1257#issuecomment-581378716
+* https://gist.github.com/bbqtd/a4ac060d6f6b9ea6fe3aabe735aa9d95
+* https://jdhao.github.io/2018/10/19/tmux_nvim_true_color/
 
 # Vim
 
