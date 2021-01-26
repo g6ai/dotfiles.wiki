@@ -1,5 +1,3 @@
-Something to keep in mind for macOS:
-
 # Bash
 
 macOS comes with a Bash version with GPLv2 license, it is a version back in 2007:
@@ -36,7 +34,7 @@ To use newer version,
 
 # tmux-256color
 
-Do not set `$TERM` in `bashrc`! It should be set by terminal emulator. However, to make prompt `$PS1` display properly (italics) in tmux, it's best to use `tmux-256color` as tmux default-terminal, as in [`tmux.conf`](https://github.com/g6ai/dotfiles/blob/master/tmux/tmux.conf). And `ncurses` does not provide the right terminfo out-of-box, which creates problem for using Vim in tmux session. To enable `tmux-256color` terminfo support in macOS:
+Do not set `$TERM` in `bashrc`! It should be set by terminal emulator. However, to make prompt `$PS1` display properly (italics) in tmux, it's best to use `tmux-256color` as tmux default-terminal, as in [`tmux.conf`](https://github.com/g6ai/dotfiles/blob/master/tmux/tmux.conf). And `ncurses` in macOS does not provide the right terminfo out-of-box, which creates problem for using Vim in tmux session. To enable `tmux-256color` terminfo support in macOS:
 
 1. Install ncurses:
 
