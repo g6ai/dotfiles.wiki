@@ -36,7 +36,7 @@ To use newer version,
 
 # tmux-256color
 
-Do not set `$TERM` in `bashrc`! It should be set by terminal emulator.
+Do not set `$TERM` in `bashrc`! It should be set by terminal emulator. However, to make prompt `$PS1` display properly (italics) in tmux, it's best to use `tmux-256color` as tmux default-terminal, as in [`tmux.conf`](https://github.com/g6ai/dotfiles/blob/master/tmux/tmux.conf). To enable `tmux-256color` support in macOS:
 
 1. Install ncurses:
 
