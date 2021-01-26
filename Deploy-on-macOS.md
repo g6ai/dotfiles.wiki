@@ -36,6 +36,8 @@ To use newer version,
 
 # tmux-256color
 
+Do not set `$TERM` in `bashrc`! It should be set by terminal emulator.
+
 1. Install ncurses:
 
     ```sh
