@@ -4,7 +4,7 @@
 
 * [inputrc](https://github.com/g6ai/dotfiles/wiki/inputrc)
 
-* [tmux.conf]()
+* [tmux.conf](https://github.com/g6ai/dotfiles/wiki/tmux.conf)
 
 * [vimrc](https://github.com/g6ai/dotfiles/wiki/vimrc)
 
