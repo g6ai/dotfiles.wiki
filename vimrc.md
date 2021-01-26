@@ -58,3 +58,15 @@ And to reset cursor to blinking bar when Vim exits:
 ```vim
 autocmd VimLeave * silent !echo -ne "\e[5 q"
 ```
+
+# Colour setting
+
+## Prevent wrong bg colour during rapid scrolling
+
+https://github.com/microsoft/terminal/issues/832#issuecomment-502454504
+
+```vim
+if (&term =~ '^xterm' && &t_Co == 256)
+  set t_ut= | set ttyscroll=1
+endif
+```
