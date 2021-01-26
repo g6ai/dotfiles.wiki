@@ -4,6 +4,8 @@
 
 * [inputrc](https://github.com/g6ai/dotfiles/wiki/inputrc)
 
+* [tmux.conf]()
+
 * [vimrc](https://github.com/g6ai/dotfiles/wiki/vimrc)
 
 ## Deployment
