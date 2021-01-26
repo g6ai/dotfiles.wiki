@@ -1,4 +1,4 @@
-# copy mode:
+# copy mode
 
 `^b [`: enter copy mode
 
