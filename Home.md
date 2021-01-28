@@ -7,6 +7,10 @@
 * [tmux.conf](https://github.com/g6ai/dotfiles/wiki/tmux.conf)
 * [vimrc](https://github.com/g6ai/dotfiles/wiki/vimrc)
 
+## Program specifics
+
+* [TeX]
+
 ## Deployment
 
 * [Deploy on macOS](https://github.com/g6ai/dotfiles/wiki/Deploy-on-macOS)
