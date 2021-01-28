@@ -70,3 +70,13 @@ if (&term =~ '^xterm' && &t_Co == 256)
   set t_ut= | set ttyscroll=1
 endif
 ```
+
+# Plugin setting
+
+## [vim-airline](https://github.com/vim-airline/vim-airline)
+
+If the current tex file is the main project file, show "root" as state indicator (nothing is shown by default):
+
+```vim
+let g:airline#extensions#vimtex#main = "root"
+```
