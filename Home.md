@@ -9,7 +9,7 @@
 
 ## Program specifics
 
-* [TeX]
+* [TeX](https://github.com/g6ai/dotfiles/wiki/TeX)
 
 ## Deployment
 
