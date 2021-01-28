@@ -80,3 +80,7 @@ If the current tex file is the main project file, show "root" as state indicator
 ```vim
 let g:airline#extensions#vimtex#main = "root"
 ```
+
+## [vimtex](https://github.com/lervag/vimtex)
+
+See [TeX](https://github.com/g6ai/dotfiles/wiki/TeX)
