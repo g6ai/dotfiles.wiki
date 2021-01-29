@@ -75,10 +75,10 @@ endif
 
 ## [vim-airline](https://github.com/vim-airline/vim-airline)
 
-If the current tex file is the main project file, show "root" as state indicator (nothing is shown by default):
+If the current tex file is the main project file, show `/` as state indicator (nothing is shown by default):
 
 ```vim
-let g:airline#extensions#vimtex#main = "root"
+let g:airline#extensions#vimtex#main = "/"
 ```
 
 Also see [TeX](https://github.com/g6ai/dotfiles/wiki/TeX).
