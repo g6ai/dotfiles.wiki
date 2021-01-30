@@ -28,7 +28,7 @@ if [[ "$(uname)" == "Darwin" ]]; then
 fi
 ```
 
-# vi string
+# vi mode string
 
 To use blinking bar in insert mode, and blinking block in command mode:
 
