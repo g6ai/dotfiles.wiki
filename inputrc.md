@@ -41,7 +41,7 @@ set vi-ins-mode-string "\1\e[5 q\2"
 set vi-cmd-mode-string "\1\e[1 q\2"
 ```
 
-To add `+`/`:` in front of prompt:
+To add `+`/`:` (in magenta) in front of prompt:
 
 ```
 set vi-ins-mode-string "\1\e[35m\2+\1\e[0m\2\1\e[5 q\2"
@@ -57,7 +57,7 @@ set vi-ins-mode-string "\ePtmux;\e\e[5 q\e\\"
 set vi-cmd-mode-string "\ePtmux;\e\e[1 q\e\\"
 ```
 
-To add `+`/`:` in front of prompt:
+To add `+`/`:` (in magenta) in front of prompt:
 
 ```
 set vi-ins-mode-string "\1\e[35m\2+\1\e[0m\2\ePtmux;\e\1\e[5 q\2\e\\"
