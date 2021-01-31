@@ -36,14 +36,14 @@ To use blinking bar in insert mode, and blinking block in command mode:
 
 See [`inputrc`](https://github.com/g6ai/dotfiles/blob/master/bash/inputrc):
 
-```conf
+```inputrc
 set vi-ins-mode-string "\1\e[5 q\2"
 set vi-cmd-mode-string "\1\e[1 q\2"
 ```
 
 To add `+`/`:` (in magenta) in front of prompt:
 
-```
+```inputrc
 set vi-ins-mode-string "\1\e[35m\2+\1\e[0m\2\1\e[5 q\2"
 set vi-cmd-mode-string "\1\e[35m\2:\1\e[0m\2\1\e[1 q\2"
 ```
@@ -52,14 +52,14 @@ set vi-cmd-mode-string "\1\e[35m\2:\1\e[0m\2\1\e[1 q\2"
 
 tmux will only forward escape sequences to the terminal if surrounded by a [DCS](https://en.wikipedia.org/wiki/ANSI_escape_code#DCS) escape sequence. See [`tmux.inputrc`](https://github.com/g6ai/dotfiles/blob/master/tmux/tmux.inputrc):
 
-```conf
+```inputrc
 set vi-ins-mode-string "\ePtmux;\e\e[5 q\e\\"
 set vi-cmd-mode-string "\ePtmux;\e\e[1 q\e\\"
 ```
 
 To add `+`/`:` (in magenta) in front of prompt:
 
-```
+```inputrc
 set vi-ins-mode-string "\1\e[35m\2+\1\e[0m\2\ePtmux;\e\1\e[5 q\2\e\\"
 set vi-cmd-mode-string "\1\e[35m\2:\1\e[0m\2\ePtmux;\e\1\e[1 q\2\e\\"
 ```
