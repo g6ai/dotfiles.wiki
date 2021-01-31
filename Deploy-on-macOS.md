@@ -2,7 +2,7 @@
 
 macOS comes with a Bash version with GPLv2 license, it is a version back in 2007:
 
-```sh
+```console
 $ /bin/bash --version
 GNU bash, version 3.2.57(1)-release (x86_64-apple-darwin18)
 Copyright (C) 2007 Free Software Foundation, Inc.
@@ -12,13 +12,13 @@ To use newer version,
 
 1. Install from brew:
 
-    ```sh
+    ```console
     $ brew install bash
     ```
 
 1. Whitelist it:
 
-    ```sh
+    ```console
     $ sudo vim /etc/shells
     ```
 
@@ -26,7 +26,7 @@ To use newer version,
 
 1. Finally set default shell:
 
-    ```sh
+    ```console
     $ chsh -s /usr/local/bin/bash
     $ echo $BASH_VERSION
     $ sudo chsh -s /usr/local/bin/bash
@@ -38,18 +38,19 @@ Do not set `$TERM` in `bashrc`! It should be set by terminal emulator. However, 
 
 1. Install ncurses:
 
-    ```sh
+    ```console
     $ brew install ncurses
     ```
+
 1. Get terminfo database:
 
-    ```sh
+    ```console
     $ /usr/local/opt/ncurses/bin/infocmp tmux-256color > ~/tmux-256color.info
     ```
 
 1. Compile `tmux-256color` terminfo:
 
-    ```sh
+    ```console
     $ tic -xe tmux-256color tmux-256color.info
     ```
 
@@ -57,7 +58,7 @@ Do not set `$TERM` in `bashrc`! It should be set by terminal emulator. However, 
 
     To use `tmux-256color` for all users:
 
-    ```sh
+    ```console
     $ sudo tic -xe tmux-256color tmux-256color.info
     ```
 
@@ -65,7 +66,7 @@ Do not set `$TERM` in `bashrc`! It should be set by terminal emulator. However, 
 
 1. Check to make sure you can use the compiled description:
 
-    ```sh
+    ```console
     $ infocmp -x tmux-256color
     ```
 
@@ -83,7 +84,7 @@ I use a Python 3.8.6 version installed by pyenv. Its dynamic library (called fra
 
 1. Uninstall `binutils` with brew temporarily. Usually instead of uninstalling we can do
 
-    ```sh
+    ```console
     $ AR=/usr/bin/ar pyenv install ...
     ```
 
@@ -91,7 +92,7 @@ I use a Python 3.8.6 version installed by pyenv. Its dynamic library (called fra
 
 1. Run following in Bash:
 
-    ```sh
+    ```console
     $ PYTHON_CONFIGURE_OPTS="--enable-framework" pyenv install 3.8.6
     ```
 
