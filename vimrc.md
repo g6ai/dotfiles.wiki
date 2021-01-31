@@ -48,10 +48,11 @@ augroup ResetCursorShape
   "autocmd VimEnter * startinsert | stopinsert
   autocmd VimEnter * normal! :startinsert :stopinsert
   "autocmd VimEnter * :normal :startinsert :stopinsert
+  autocmd VimEnter * redraw!
 augroup END
 ```
 
-This works for ordinary Bash session and tmux session. `silent !echo` approach breaks cursor position when Vim exits, see this [GitHub issue comment](https://github.com/vim/vim/issues/1630#issuecomment-293058227).
+This works for ordinary Bash session and tmux session. `silent !echo` approach breaks cursor position when Vim exits, see this [GitHub issue comment](https://github.com/vim/vim/issues/1630#issuecomment-293058227). `redraw` is necessary, see [this issue](https://github.com/g6ai/dotfiles/issues/2).
 
 And to reset cursor to blinking bar when Vim exits:
 
