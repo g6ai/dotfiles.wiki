@@ -1,4 +1,4 @@
-I use Vim to edit and compile LaTeX files, with the help of [vimtex](https://github.com/lervag/vimtex) and [UltiSnips](https://github.com/SirVer/ultisnips) plugin.
+I use Vim to edit and compile LaTeX files, with the help of [vimtex](https://github.com/lervag/vimtex) and [UltiSnips](https://github.com/SirVer/ultisnips) plugins.
 
 # vimtex
 
