@@ -51,7 +51,7 @@ This works for ordinary Bash session and tmux session. `silent !echo` approach b
 And to reset cursor to blinking bar when Vim exits:
 
 ```vim
-autocmd VimLeave * silent !echo -ne "\1\e[5 q\2"
+autocmd VimLeave * silent !echo -ne "\e[5 q"
 ```
 
 # Colour setting
