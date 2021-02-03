@@ -1,4 +1,4 @@
-I use Vim to edit and compile LaTeX files, with the help of [vimtex](https://github.com/lervag/vimtex) plugin.
+I use Vim to edit and compile LaTeX files, with the help of [vimtex](https://github.com/lervag/vimtex) and [UltiSnips](https://github.com/SirVer/ultisnips) plugin.
 
 # vimtex
 
@@ -46,3 +46,7 @@ State indicators:
 ```
 
 My setting is [here](https://github.com/g6ai/dotfiles/wiki/vimrc#vim-airline).
+
+# UltiSnips
+
+I use Honza's [vim-snippets/snippets/tex.snippets](https://github.com/honza/vim-snippets/blob/master/snippets/tex.snippets) for basic snippets compeletion, which is configured in my `vimrc`. I also maintain a personal [tex.snippets](https://github.com/g6ai/dotfiles/blob/master/vim/UltiSnips/tex.snippets) for my own use.
