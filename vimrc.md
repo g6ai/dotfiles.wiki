@@ -32,13 +32,7 @@ let &t_SR .= "\e[4 q" " SR = REPLACE mode
 let &t_EI .= "\e[1 q" " EI = NORMAL mode (ELSE)
 ```
 
-Similar to [`inputrc`](https://github.com/g6ai/dotfiles/wiki/inputrc), these configs need to modify for tmux:
-
-```vim
-let &t_SI .= "\ePtmux;\e\e[5 q\e\\"
-let &t_SR .= "\ePtmux;\e\e[4 q\e\\"
-let &t_EI .= "\ePtmux;\e\e[1 q\e\\"
-```
+There's no need to set tmux DCS escape sequence in `vimrc`. "tmux will keep track of the correct cursor shape when you switch windows/panes." as per https://stackoverflow.com/a/42118416/10039621. Also see [this issue](https://github.com/g6ai/dotfiles/issues/3).
 
 To intialise cursor shape on startup:
 
@@ -57,7 +51,7 @@ This works for ordinary Bash session and tmux session. `silent !echo` approach b
 And to reset cursor to blinking bar when Vim exits:
 
 ```vim
-autocmd VimLeave * silent !echo -ne "\e[5 q"
+autocmd VimLeave * silent !echo -ne "\1\e[5 q\2"
 ```
 
 # Colour setting
