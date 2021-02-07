@@ -7,9 +7,9 @@
 * `<leader>y`: copy to system clipboard
 * `<leader>p`: paste from system clipboard
 * `<C-p>`: toggle paste mode
-* `<leader>td`: close current buffer and restore the previous one to current split
-* `<leader>tn`: move to next buffer
-* `<leader>tp`: move to previous buffer
+* `<leader>bd`: close current buffer and restore the previous one to current split
+* `<leader>bn`: move to next buffer
+* `<leader>bp`: move to previous buffer
 * `<C-j>`, `<C-k>`, `<C-h>`, `<C-l>`: move among windows
 * `NE`: switch on line numbered from 0. E: ein. Works better without relative numbering
 * `NA`: switch off line numbered from 0. A: aus
@@ -21,6 +21,7 @@
 * `ts`: TmuxlineSnapshot to `~/.tmuxline.snapshot`, `tmuxline.vim` plugin
 * `<C-m>`: vim_markdown_preview_hotkey, `vim-markdown-preview` plugin
 * `<leader>ff`: search files, `LeaderF` plugin
+* `<leader>fb`: search buffers, `LeaderF` plugin
 * `<C-s>`: open snippet window in insert mode, `Leaderf-snippet` plugin
 
 # Cursor setting
