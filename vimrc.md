@@ -94,4 +94,8 @@ If you'd like better performance, install the C extension of the fuzzy matching 
 
 * Uninstall the C extension
 
+```vim
 :LeaderfUninstallCExtension
+```
+
+* Issue: [To run install.sh correctly in pyenv installed python version](https://github.com/Yggdroot/LeaderF/issues/772)
