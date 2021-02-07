@@ -81,3 +81,17 @@ Also see [TeX](https://github.com/g6ai/dotfiles/wiki/TeX).
 ## [vimtex](https://github.com/lervag/vimtex)
 
 See [TeX](https://github.com/g6ai/dotfiles/wiki/TeX).
+
+## [LeaderF](https://github.com/Yggdroot/LeaderF)
+
+If you'd like better performance, install the C extension of the fuzzy matching algorithm, which is more than 10 times faster. See [this link](https://github.com/Yggdroot/LeaderF#performance).
+
+* Install the C extension
+
+```vim
+:LeaderfInstallCExtension
+```
+
+* Uninstall the C extension
+
+:LeaderfUninstallCExtension
