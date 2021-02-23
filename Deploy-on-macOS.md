@@ -112,7 +112,7 @@ $ defaults read -g AppleInterfaceStyle
 
 In my [vimrc](https://github.com/g6ai/dotfiles/blob/master/vim/vimrc), function `MacBackground()` utilises it.
 
-### Change colour theme with system appearance
+### Change gVim colour theme with system appearance
 
 Per [this pull](https://github.com/macvim-dev/macvim/pull/929) of MacVim:
 
