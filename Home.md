@@ -1,5 +1,7 @@
 # Dotfiles Wiki Contents
 
+* [Screenshots](https://github.com/g6ai/dotfiles/wiki/Screenshots)
+
 ## Config details
 
 * [bashrc](https://github.com/g6ai/dotfiles/wiki/bashrc)
