@@ -17,7 +17,7 @@
 ## Plugin none-default shortcuts
 
 * `<leader>i`: IndentGuidesToggle, `vim-indent-guides` plugin
-* `tb`: call `ToggleBackground()` function to toggle between dark and light colour schemes. This function uses `vim-airline` plugin
+* `tb`: call `ToggleBackground()` to toggle between dark and light colour schemes. The function uses `vim-airline` plugin
 * `nt`: toggle NERDTree and refresh Airline, `NERDTree` plugin
 * `ts`: TmuxlineSnapshot to `~/.tmuxline.snapshot`, `tmuxline.vim` plugin
 * `<C-m>`: vim_markdown_preview_hotkey, `vim-markdown-preview` plugin
