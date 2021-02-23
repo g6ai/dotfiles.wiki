@@ -78,6 +78,8 @@ Ref:
 
 # Vim
 
+## Python
+
 When installing using brew, use the cask version, because it has `python/dyn` and `python3/dyn` enabled. Otherwise you need to compile Vim.
 
 I use a Python 3.8.6 version installed by pyenv. Its dynamic library (called framework in macOS) is linked in `vimrc`. To build CPython with framework support on macOS:
@@ -97,3 +99,24 @@ I use a Python 3.8.6 version installed by pyenv. Its dynamic library (called fra
     ```
 
 I tried this with pyenv-virtualenv but no luck.
+
+## Colour scheme
+
+### Set colour scheme on Vim startup
+
+This command queries system appearance:
+
+```console
+$ defaults read -g AppleInterfaceStyle
+```
+
+In my [vimrc](https://github.com/g6ai/dotfiles/blob/master/vim/vimrc), function `MacBackground()` utilises it.
+
+### Change colour theme with system appearance
+
+Per [this pull](https://github.com/macvim-dev/macvim/pull/929) of MacVim:
+
+* An event `OSAppearanceChanged` is added. This event is emitted when MacVim changes its appearance.
+* A vim variable `v:os_appearance` is added. This variable reflects the appearance setting.
+
+In my [vimrc](https://github.com/g6ai/dotfiles/blob/master/vim/vimrc), function `MacGUIBackground()` utilises it.
