@@ -73,6 +73,16 @@ endif
 
 ## [vim-airline](https://github.com/vim-airline/vim-airline)
 
+### Refreshing
+
+Many functionalities changes the status line and may break it. To repair this, manually shoot `AirlineRefresh` command. Usually use in conjunction with `airline#extensions#tabline#buffers#invalidate()` in the next section.
+
+### Tabline
+
+airline-tabline usually needs to be manually refreshed, by calling `airline#extensions#tabline#buffers#invalidate()`. This could be followed by `AirlineRefresh` command. See [this issue](https://github.com/vim-airline/vim-airline/issues/1590).
+
+### TeX
+
 If the current tex file is the main project file, show `/` as state indicator (nothing is shown by default):
 
 ```vim
