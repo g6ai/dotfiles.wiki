@@ -1,6 +1,6 @@
 # List of shortcuts defined in [`vimrc`](https://github.com/g6ai/dotfiles/blob/master/vim/vimrc)
 
-## Generic
+## Generic shortcuts
 
 * `;`: leader and localleader
 * `<C-n>`: toggle relative numbering
@@ -13,6 +13,7 @@
 * `<C-j>`, `<C-k>`, `<C-h>`, `<C-l>`: move among windows
 * `NE`: switch on line numbered from 0. E: ein. Works better without relative numbering
 * `NA`: switch off line numbered from 0. A: aus
+* `tb`: call `ToggleBackground()` function to toggle between dark and light colour schemes.
 
 ## Plugin none-default shortcuts
 
@@ -26,7 +27,7 @@
 
 # Cursor setting
 
-gVim handles cursor automatically: blinking block in normal (command) mode, blinking bar in insert mode. To mimic this behavior for command-line Vim, I configure variables `t_SI` (INSERT mode), `t_SR` (REPLACE mode), and `t_EI (NORMAL mode), respectively:
+gVim handles cursor automatically: blinking block in normal (command) mode, blinking bar in insert mode. To mimic this behavior for command-line Vim, I configure variables `t_SI` (INSERT mode), `t_SR` (REPLACE mode), and `t_EI` (NORMAL mode), respectively:
 
 ```vim
 let &t_SI .= "\e[5 q" " SI = INSERT mode
