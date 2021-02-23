@@ -69,6 +69,10 @@ if (&term =~ '^xterm' && &t_Co == 256)
 endif
 ```
 
+## MacVim
+
+See [this section](https://github.com/g6ai/dotfiles/wiki/Deploy-on-macOS#colour-scheme).
+
 # Plugin setting
 
 ## [vim-airline](https://github.com/vim-airline/vim-airline)
