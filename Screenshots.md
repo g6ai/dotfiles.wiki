@@ -15,3 +15,9 @@ With github Vim colour scheme
 For bare-bone machine without Vim plugins. I designed a Vim theme based on slate colour scheme, and a tmux theme.
 
 [[screenshots/simple.png|simple mode]]
+
+# MacVim gVim
+
+With github Vim colour scheme. The powerline fonts are better aligned.
+
+[[screenshots/macvim.png|MacVim]]
