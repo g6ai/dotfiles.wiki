@@ -12,6 +12,6 @@ With github Vim colour scheme
 
 # Simple mode
 
-For bare-bone machine without Vim plugins. I designed a Vim theme based on slate colour scheme
+For bare-bone machine without Vim plugins. I designed a Vim theme based on slate colour scheme, and a tmux theme.
 
 [[screenshots/simple.png|simple mode]]
