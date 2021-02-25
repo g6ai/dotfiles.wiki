@@ -3,6 +3,7 @@
 ## Generic shortcuts
 
 * `;`: leader and localleader
+* `:Recfg`: reload `vimrc` and `gvimrc` (if gVim is running)
 * `<C-n>`: toggle relative numbering
 * `<leader>y`: copy to system clipboard
 * `<leader>p`: paste from system clipboard
@@ -11,8 +12,8 @@
 * `<leader>bn`: move to next buffer
 * `<leader>bp`: move to previous buffer
 * `<C-j>`, `<C-k>`, `<C-h>`, `<C-l>`: move among windows
-* `NE`: switch on line numbered from 0. E: ein. Works better without relative numbering
-* `NA`: switch off line numbered from 0. A: aus
+* `:NE`: switch on line numbered from 0. E: ein. Works better without relative numbering
+* `:NA`: switch off line numbered from 0. A: aus
 
 ## Plugin none-default shortcuts
 
