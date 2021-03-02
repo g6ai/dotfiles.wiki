@@ -3,7 +3,7 @@
 ## Generic shortcuts
 
 * `;`: leader and localleader
-* `:Recfg`: reload `vimrc` and `gvimrc` (if gVim is running)
+* `:RC`: reload `vimrc` and `gvimrc` (if gVim is running)
 * `<C-n>`: toggle relative numbering
 * `<leader>y`: copy to system clipboard
 * `<leader>p`: paste from system clipboard
