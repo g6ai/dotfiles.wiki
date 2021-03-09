@@ -96,7 +96,7 @@ let g:airline#extensions#vimtex#main = "/"
 
 Also see [TeX](https://github.com/g6ai/dotfiles/wiki/TeX).
 
-## [vimtex](https://github.com/lervag/vimtex)
+## [VimTeX](https://github.com/lervag/vimtex)
 
 See [TeX](https://github.com/g6ai/dotfiles/wiki/TeX).
 
