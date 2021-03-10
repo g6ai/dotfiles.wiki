@@ -24,7 +24,7 @@
 * `<C-m>`: vim_markdown_preview_hotkey, `vim-markdown-preview` plugin
 * `<leader>ff`: search files, `LeaderF` plugin
 * `<leader>fb`: search buffers, `LeaderF` plugin
-* `<C-s>`: open snippet window in insert mode, `Leaderf-snippet` plugin
+* `<C-s>`: open snippet window in insert mode, `LeaderF-snippet` plugin
 
 # Cursor setting
 
