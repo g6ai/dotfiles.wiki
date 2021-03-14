@@ -14,7 +14,7 @@
 
 * [TeX](https://github.com/g6ai/dotfiles/wiki/TeX)
 
-### Details
+## Details
 
 * [Cursor](https://github.com/g6ai/dotfiles/wiki/Cursor)
 
