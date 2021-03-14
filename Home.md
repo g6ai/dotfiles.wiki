@@ -3,20 +3,19 @@
 * [Screenshots](https://github.com/g6ai/dotfiles/wiki/Screenshots)
 
 ## Config details
-
+### Files
 * [bashrc](https://github.com/g6ai/dotfiles/wiki/bashrc)
 * [zshrc](https://github.com/g6ai/dotfiles/wiki/zshrc)
 * [inputrc](https://github.com/g6ai/dotfiles/wiki/inputrc)
 * [tmux.conf](https://github.com/g6ai/dotfiles/wiki/tmux.conf)
 * [vimrc](https://github.com/g6ai/dotfiles/wiki/vimrc)
 
+### Special topics
+* [Cursor](https://github.com/g6ai/dotfiles/wiki/Cursor)
+
 ## Program specifics
 
 * [TeX](https://github.com/g6ai/dotfiles/wiki/TeX)
-
-## Details
-
-* [Cursor](https://github.com/g6ai/dotfiles/wiki/Cursor)
 
 ## Deployment
 
