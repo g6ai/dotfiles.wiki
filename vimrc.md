@@ -43,7 +43,7 @@ There's no need to set tmux DCS escape sequence in `vimrc`. "tmux will keep trac
 To intialise cursor shape on startup:
 
 ```vim
-augroup ResetCursorShape
+augroup reset_cursor_shape
   au!
   "autocmd VimEnter * startinsert | stopinsert
   autocmd VimEnter * normal! :startinsert :stopinsert
