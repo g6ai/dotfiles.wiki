@@ -21,6 +21,8 @@
 * `tb`: call `ToggleBackground()` to toggle between dark and light colour schemes. The function uses `vim-airline` plugin
 * `nt`: toggle NERDTree and refresh Airline, `NERDTree` plugin
 * `ts`: TmuxlineSnapshot to `~/.tmuxline.snapshot`, `tmuxline.vim` plugin
+* `<leader>l/`: cd to b:vimtex.root, `VimTeX` plugin
+* `<leader>ld`: Stop & clean VimTeX, delete `*.bbl` file. `VimTeX` plugin
 * `<C-m>`: vim_markdown_preview_hotkey, `vim-markdown-preview` plugin
 * `<leader>ff`: search files, `LeaderF` plugin
 * `<leader>fb`: search buffers, `LeaderF` plugin
