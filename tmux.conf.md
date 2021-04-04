@@ -61,7 +61,7 @@ Install `xclip` using system package manager if not installed already.
 bind -T copy-mode-vi Enter send-keys -X copy-pipe-and-cancel "xclip -i -f -selection primary | xclip -i -selection clipboard"
 ```
 
-According to https://wiki.archlinux.org/index.php/Tmux#X_clipboard_integration :
+According to https://wiki.archlinux.org/index.php/Tmux#X_clipboard_integration:
 
 Nevertheless, it is neater to use xsel because xclip does not close STDOUT after it has read from the tmux buffer. As such, tmux does not know that the copy task has completed, and continues to wait for xclip to terminate, thereby rendering tmux unresponsive. A workaround is to redirect STDOUT to /dev/null:
 
