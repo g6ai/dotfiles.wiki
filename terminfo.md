@@ -60,13 +60,13 @@ $ sudo tic -x terminfo.src
     set -as terminal-overrides ',*:sitm=\E[3m'
     ```
 
-* Curly underline, `Smulx=\E[4\::%p1%dm` entry, see https://github.com/tmux/tmux/issues/1492#issuecomment-427939241. This is a user-defined capability, and needs to be enabled by terminal emulators first. kitty and iTerm2 implemented curly underline. kitty has its own terminfo `xterm-kitty` which includes curly underline entry. `tmux-256color` also has it. But it's not available in `xterm-256color`. Therefore, kitty can show curly underline with `xterm-kitty` but iTerm2 cannot show curly underline with `xterm-256color`, but both can display curly underline in tmux with `tmux-256color`, provided this line is added into `tmux.conf`:
+* Curly underline, `Smulx=\E[4\:%p1%dm` entry, see https://github.com/tmux/tmux/issues/1492#issuecomment-427939241. This is a user-defined capability, and needs to be enabled by terminal emulators first. kitty and iTerm2 implemented curly underline. kitty has its own terminfo `xterm-kitty` which includes curly underline entry. `tmux-256color` also has it. But it's not available in `xterm-256color`. Therefore, kitty can show curly underline with `xterm-kitty` but iTerm2 cannot show curly underline with `xterm-256color`, but both can display curly underline in tmux with `tmux-256color`, provided this line is added into `tmux.conf`:
 
     ```
     set -as terminal-overrides ',*:Smulx=\E[4::%p1%dm'
     ```
 
-* Coloured underline, `Setulc=\E[58::2::%p1%{65536}%/%d::%p1%{256}%/%{255}%&%d::%p1%{255}%&%d%;m` entry, see https://github.com/tmux/tmux/pull/1771#issuecomment-500906522. I'm not sure if it exists in which `terminfo`, but for tmux at least add this line into `tmux.conf`:
+* Coloured underline, `Setulc=\E[38\:2\:\:%p1%{65536}%/%d\:%p1%{256}%/%{255}%&%d\:%p1%{255}%&%d%;m` entry, see https://github.com/tmux/tmux/pull/1771#issuecomment-500906522. I'm not sure if it exists in which `terminfo`, but for tmux at least add this line into `tmux.conf`:
 
     ```
     set -as terminal-overrides ',*:Setulc=\E[58::2::%p1%{65536}%/%d::%p1%{256}%/%{255}%&%d::%p1%{255}%&%d%;m'
