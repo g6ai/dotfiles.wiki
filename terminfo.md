@@ -76,4 +76,5 @@ Ref:
 
 * https://github.com/tmux/tmux/issues/1257#issuecomment-581378716
 * https://gist.github.com/bbqtd/a4ac060d6f6b9ea6fe3aabe735aa9d95
+* https://jdhao.github.io/2020/06/14/kitty_tmux_open_terminal_fail/
 * https://jdhao.github.io/2018/10/19/tmux_nvim_true_color/
