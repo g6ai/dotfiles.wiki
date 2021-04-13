@@ -12,6 +12,7 @@
 
 ### Special topics
 * [Cursor](https://github.com/g6ai/dotfiles/wiki/Cursor)
+* [terminfo](https://github.com/g6ai/dotfiles/wiki/terminfo)
 
 ## Program specifics
 
