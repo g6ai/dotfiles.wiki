@@ -11,11 +11,13 @@
 * [vimrc](https://github.com/g6ai/dotfiles/wiki/vimrc)
 
 ### Special topics
+* [`terminfo`](https://github.com/g6ai/dotfiles/wiki/terminfo)
+* [Colour](https://github.com/g6ai/dotfiles/wiki/Colour)
 * [Cursor](https://github.com/g6ai/dotfiles/wiki/Cursor)
-* [terminfo](https://github.com/g6ai/dotfiles/wiki/terminfo)
 
 ## Program specifics
 
+* [Terminal Emulators](https://github.com/g6ai/dotfiles/wiki/Terminal-Emulators)
 * [TeX](https://github.com/g6ai/dotfiles/wiki/TeX)
 
 ## Deployment
