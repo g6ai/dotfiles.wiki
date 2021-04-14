@@ -66,11 +66,13 @@ $ sudo tic -x terminfo.src
     set -as terminal-overrides ',*:Smulx=\E[4::%p1%dm'
     ```
 
-* Coloured underline, `Setulc=\E[38\:2\:\:%p1%{65536}%/%d\:%p1%{256}%/%{255}%&%d\:%p1%{255}%&%d%;m` entry, see https://github.com/tmux/tmux/pull/1771#issuecomment-500906522. I'm not sure if it exists in which `terminfo`, but for tmux at least add this line into `tmux.conf`:
+* Coloured underline, `Setulc=\E[38\:2\:\:%p1%{65536}%/%d\:%p1%{256}%/%{255}%&%d\:%p1%{255}%&%d%;m` entry, see https://github.com/tmux/tmux/pull/1771#issuecomment-500906522. This is only supported by kitty as of right now, but you do not need to add the following line to `tmux.conf`:
 
     ```
     set -as terminal-overrides ',*:Setulc=\E[58::2::%p1%{65536}%/%d::%p1%{256}%/%{255}%&%d::%p1%{255}%&%d%;m'
     ```
+
+Because kitty can display coloured underline in tmux without configuring it in `tmux.conf`. iTerm2 and Alacritty do not support coloured underline, that means when you use tmux with those two terminal emulators, coloured underline won't work even if you put that line in `tmux.conf`.
 
 Ref:
 
