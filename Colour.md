@@ -34,3 +34,6 @@ For terminal emulator that do not support true colour (better not use such termi
 | **Grey**, 50% brightness, `#808080`, ![#808080](https://via.placeholder.com/15/808080/000000?text=+) | ![#808080](https://via.placeholder.com/15/808080/000000?text=+) `#808080`, `008`, 50% brightness
 | **DimGrey**, 41% brightness, `#696969`, ![#696969](https://via.placeholder.com/15/696969/000000?text=+) | ![#6c6c6c](https://via.placeholder.com/15/6c6c6c/000000?text=+) `#6c6c6c`, `242`, 40% brightness
 
+# Ref:
+
+* https://en.wikipedia.org/wiki/X11_color_names#Clashes_between_web_and_X11_colors_in_the_CSS_color_scheme
