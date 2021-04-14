@@ -34,7 +34,7 @@ To use newer version,
 
 # tmux-256color
 
-Do not set `$TERM` in `bashrc`! It should be set by terminal emulator. However, to make prompt `$PS1` display properly (italics) in tmux, it's best to use `tmux-256color` as tmux default-terminal, as in [`tmux.conf`](https://github.com/g6ai/dotfiles/blob/master/tmux/tmux.conf). And `ncurses` in macOS does not provide the right terminfo out-of-box, which creates problem for using Vim in tmux session. To enable `tmux-256color` terminfo support in macOS, see [`terminfo`](https://github.com/g6ai/dotfiles/wiki/terminfo):
+Do not set `$TERM` in `bashrc`! It should be set by terminal emulator. However, to make prompt `$PS1` display properly (italics) in tmux, it's best to use `tmux-256color` as tmux default-terminal, as in [`tmux.conf`](https://github.com/g6ai/dotfiles/blob/master/tmux/tmux.conf). And `ncurses` in macOS does not provide the right terminfo out-of-box, which creates problem for using Vim in tmux session. To enable `tmux-256color` terminfo support in macOS, see [`terminfo`](https://github.com/g6ai/dotfiles/wiki/terminfo).
 
 # Vim
 
