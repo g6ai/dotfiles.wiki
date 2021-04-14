@@ -13,7 +13,7 @@ Zsh cursor | OK | OK | OK | OK
 Vim cursor | OK | OK | change w/ background | change w/ background
 tmux shell | `$SHELL` | `$SHELL` | set by terminal | set by terminal
 powerline font | NG | OK | OK | NG
-ligature | NA | OK | no gpu accel | NA
+ligature | NA | OK | no GPU acceleration | NA
 italics | NA | `xterm-kitty` | set by terminal | `alacritty` | NA in `xterm-256color`
 tmux italics | OK | OK | OK | OK | `tmux-256color`
 curly underline | NA | `xterm-kitty` | NA | NA | NA in `xterm-256color`
