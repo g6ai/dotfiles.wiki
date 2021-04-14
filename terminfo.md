@@ -74,7 +74,7 @@ $ sudo tic -x terminfo.src
 
     Because kitty can display coloured underline in tmux without configuring it in `tmux.conf`. iTerm2 and Alacritty do not support coloured underline, that means when you use tmux with those two terminal emulators, coloured underline won't work even if you put that line in `tmux.conf`.
 
-Ref:
+# Ref:
 
 * https://github.com/tmux/tmux/issues/1257#issuecomment-581378716
 * https://gist.github.com/bbqtd/a4ac060d6f6b9ea6fe3aabe735aa9d95
