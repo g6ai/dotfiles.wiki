@@ -7,7 +7,7 @@ Tested on *macOS Mojave 10.14.6*. Subject to change. For now, kitty best support
 &nbsp; | Terminal.app | kitty | iTerm2 | Alacritty | *Note*
 --: | :--: | :--: | :--: | :--: | :--:
 version | 2.9.5 (421.2) | 0.19.3 (218B) | 3.4.4 (119B) | 0.7.2 (123B)
-default `$TERM` | `xterm-256color` | `xterm-kitty` | `xterm-256color | `alacritty`
+default `$TERM` | `xterm-256color` | `xterm-kitty` | `xterm-256color` | `alacritty`
 Bash cursor | OK | OK | OK | OK
 Zsh cursor | OK | OK | OK | OK
 Vim cursor | OK | OK | change w/ background | change w/ background
