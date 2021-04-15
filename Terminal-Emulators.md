@@ -2,6 +2,12 @@ Also see [`terminfo`](https://github.com/g6ai/dotfiles/wiki/terminfo).
 
 # Comparison of terminal emulators
 
+## Performance
+
+See https://danluu.com/term-latency/ or similar posts
+
+## Capabilities
+
 Tested on *macOS Mojave 10.14.6*. Subject to change. For now, kitty best supports the functions in this table.
 
 &nbsp; | Terminal.app | kitty | iTerm2 | Alacritty | *Note*
