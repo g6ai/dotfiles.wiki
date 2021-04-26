@@ -4,7 +4,7 @@ This is a `coc.nvim` setup procedure that works for Neovim, which aims to:
 
 * Format with `black` manually and automatically on save.
 
-So here is my setup procedure:
+This page is based on [my answer](https://vi.stackexchange.com/a/31087/25033) of a question in Vi and Vim Stack Exchange. So here is my setup procedure:
 
 1. Configure venv in `coc-settings.json`:
 
