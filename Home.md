@@ -19,6 +19,7 @@
 
 * [Terminal Emulators](https://github.com/g6ai/dotfiles/wiki/Terminal-Emulators)
 * [TeX](https://github.com/g6ai/dotfiles/wiki/TeX)
+* [coc.nvim](https://github.com/g6ai/dotfiles/wiki/coc.nvim)
 
 ## Deployment
 
