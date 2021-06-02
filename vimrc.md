@@ -24,8 +24,8 @@
 * `<leader>l/`: cd to b:vimtex.root, `VimTeX` plugin
 * `<leader>ld`: Stop & clean VimTeX, delete `*.bbl` file. `VimTeX` plugin
 * `<C-m>`: vim_markdown_preview_hotkey, `vim-markdown-preview` plugin
-* `<leader>ff`: search files, `LeaderF` plugin
-* `<leader>fb`: search buffers, `LeaderF` plugin
+* `<leader>ff`: search files, `telescope.nvim` (for Neovim 0.5+) or `LeaderF` plugin
+* `<leader>fb`: search buffers, `telescope.nvim` (for Neovim 0.5+) or `LeaderF` plugin
 * `<C-s>`: open snippet window in insert mode, `LeaderF-snippet` plugin
 
 # Cursor setting
