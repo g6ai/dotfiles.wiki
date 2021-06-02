@@ -4,4 +4,4 @@ Cursor settings for:
 * Common terminal (e.g. Apple Terminal), iTerm2
 * Vim, Neovim
 
-https://neovim.io/doc/user/options.html#'guicursor'
+[Neovim doc on guicursor](https://neovim.io/doc/user/options.html#'guicursor')
