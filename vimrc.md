@@ -20,7 +20,7 @@
 * `<leader>i`: IndentGuidesToggle, `vim-indent-guides` plugin
 * `tb`: call `ToggleBackground()` to toggle between dark and light colour schemes. The function uses `vim-airline` plugin
 * `<leader>nt`: toggle NERDTree and refresh Airline, `NERDTree` plugin
-* `:TSiceberg`: TmuxlineSnapshot with iceberg theme to `~/.config/tmux/tmuxline_iceberg.snapshot`, `tmuxline.vim` plugin
+* `:TLiceberg`: TmuxlineSnapshot with iceberg theme to `~/.config/tmux/tmuxline_iceberg.snapshot`, `tmuxline.vim` plugin
 * `<leader>l/`: cd to b:vimtex.root, `VimTeX` plugin
 * `<leader>ld`: Stop & clean VimTeX, delete `*.bbl` file. `VimTeX` plugin
 * `<C-m>`: vim_markdown_preview_hotkey, `vim-markdown-preview` plugin
