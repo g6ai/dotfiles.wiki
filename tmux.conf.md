@@ -73,5 +73,5 @@ bind-key p run "xclip -o -sel clip | tmux load-buffer - ; tmux paste-buffer"
 
 # Helper scripts
 
-* `update_display_tmuxline.sh` updates environment variable `$DISPLAY` and tmuxline when tmux sessions are re-attached. This is especially useful when attaching tmux session over SSH X session, as Vim clipboard refers to `$DISPLAY` when forwarding clipboard content through X11. See this [commit](https://github.com/g6ai/dotfiles/commit/e10c00477d2c8b451e935b597a747706c19e02c3) for updating tmuxline in Vim sessions.
+* `update_display_tmuxline.sh` updates environment variable `$DISPLAY` and tmuxline for all panes when tmux sessions are re-attached. This is especially useful when attaching tmux session over SSH X session, as Vim clipboard refers to `$DISPLAY` when forwarding clipboard content through X11. See this [commit](https://github.com/g6ai/dotfiles/commit/e10c00477d2c8b451e935b597a747706c19e02c3) and this [commit](https://github.com/g6ai/dotfiles/commit/665697ff9017f92096456e45e1bba7aadb37c95a) for updating tmuxline in Vim sessions.
 * `update_tmuxline.sh` updates tmuxline when changing tmux sessions and the focus on tmux panes. This script does not deal with Vim session, as it is updated by the `update_tmuxline` augroup in [vimrc](https://github.com/g6ai/dotfiles/blob/master/vim/vimrc).
