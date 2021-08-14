@@ -2,7 +2,7 @@
 
 > Terminfo is a library and database that enables programs to use display terminals in a device-independent manner.
 
-In layman's terms, your terminal emulator uses `terminfo` to diaplay CLI, or talk to tmux/Vim so they can display the text based interface.
+In layman's terms, your terminal emulator uses `terminfo` to display CLI, or talk to tmux/Vim so they can display the text based interface.
 
 Currently, Thomas E. Dickey maintains `ncurses` and the distributed `terminfo` database. Here are links to a [table of content of `terminfo` database](https://invisible-island.net/ncurses/terminfo.src-sections.html), a [`terminfo` database](https://invisible-island.net/ncurses/terminfo.src.html), and a [coloured `terminfo` database](https://invisible-island.net/ncurses/terminfo.ti.html).
 
