@@ -24,7 +24,7 @@ For macOS, `inputrc` file needs to be loaded manually in [`bash_profile`](https:
 
 ```bash
 if [[ "$(uname)" == "Darwin" ]]; then
-    bind -f $INPUTRC 
+    bind -f $INPUTRC
 fi
 ```
 
@@ -50,14 +50,16 @@ set vi-cmd-mode-string "\1\e[35m\2:\1\e[0m\2\1\e[1 q\2"
 
 ## tmux
 
-tmux will only forward escape sequences to the terminal if surrounded by a [DCS](https://en.wikipedia.org/wiki/ANSI_escape_code#DCS) escape sequence. See [`tmux.inputrc`](https://github.com/g6ai/dotfiles/blob/master/tmux/tmux.inputrc):
+tmux does not need special treatment in this regard. Use the mode-strings above. The following is obsolete.
+
+~~tmux will only forward escape sequences to the terminal if surrounded by a [DCS](https://en.wikipedia.org/wiki/ANSI_escape_code#DCS) escape sequence. See [`tmux.inputrc`](https://github.com/g6ai/dotfiles/blob/master/tmux/tmux.inputrc):~~
 
 ```inputrc
 set vi-ins-mode-string "\ePtmux;\e\e[5 q\e\\"
 set vi-cmd-mode-string "\ePtmux;\e\e[1 q\e\\"
 ```
 
-To add `+`/`:` (in magenta) in front of prompt:
+~~To add `+`/`:` (in magenta) in front of prompt:~~
 
 ```inputrc
 set vi-ins-mode-string "\1\e[35m\2+\1\e[0m\2\ePtmux;\e\1\e[5 q\2\e\\"
